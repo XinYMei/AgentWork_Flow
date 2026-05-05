@@ -1,0 +1,17 @@
+# Runtime task outputs can contain absolute local paths, prompts, logs, model
+# outputs, API request summaries, and codebase snapshots. Do not publish them.
+tasks/*
+!tasks/README.md
+
+# Python cache files are machine-local build artifacts.
+scripts/__pycache__/
+scripts/*.pyc
+
+# Defensive ignores for generated logs/artifacts if task directories are moved.
+**/artifacts/
+**/*_stdout.txt
+**/*_stderr.txt
+**/*_api_request.json
+**/*_api_response.json
+**/*_api_error.txt
+**/full_workflow_state.json

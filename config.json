@@ -1,0 +1,22 @@
+{
+  "max_rounds": 3,
+  "codex_model": "gpt-5.4",
+  "codex_reasoning_effort": "high",
+  "claude_model": "",
+  "claude_effort": "max",
+  "codex_bin": "codex",
+  "claude_bin": "claude",
+  "agent_backend": "cli",
+  "api_fallback_enabled": true,
+  "openai_api_model": "gpt-5.4",
+  "openai_api_reasoning_effort": "high",
+  "openai_api_timeout_seconds": 600,
+  "openai_api_max_output_tokens": 12000,
+  "agent_cli_timeout_seconds": 1800,
+  "matlab_timeout_seconds": 300,
+  "matlab_max_files": 20,
+  "allow_large_matlab_scan": false,
+  "code_snapshot_max_depth": 4,
+  "code_snapshot_max_entries": 200,
+  "key_files_max_count": 50
+}
